@@ -1,0 +1,11 @@
+n,n_bad,bal_acc,FAR,false_reject_rate,AUC,method,subset,note,FAR@80%good
+1355,786,0.4231252543411279,0.19592875318066158,0.9578207381370826,0.4782485231444837,"common proprio GBM, trained on DROID","all (1,355)",,0.7315521628498728
+50,40,0.48750000000000004,0.225,0.8,0.46499999999999997,"common proprio GBM, trained on DROID",human-labelled (50),,0.875
+793,505,0.4772552255225523,0.07326732673267326,0.9722222222222222,0.5159515951595159,"common proprio GBM, trained on DROID",no 'noisy' disclaimer,,0.695049504950495
+1355,786,0.9529150288216013,0.020356234096692113,0.07381370826010547,0.9818774958970025,"common proprio GBM, trained on UCSD (in-domain CV, reference)","all (1,355)",,0.011450381679389313
+50,40,0.75,0.0,0.5,0.875,"common proprio GBM, trained on UCSD (in-domain CV, reference)",human-labelled (50),,0.2
+793,505,0.9474284928492849,0.007920792079207921,0.09722222222222221,0.9828726622662267,"common proprio GBM, trained on UCSD (in-domain CV, reference)",no 'noisy' disclaimer,,0.0
+300,165,0.5,0.0,1.0,0.45560044893378226,VLM zero-shot (Gemma-4-E2B),VLM sample (all),threshold 0.5,0.6848484848484848
+50,40,0.5,0.0,1.0,0.32625000000000004,VLM zero-shot (Gemma-4-E2B),VLM sample human-labelled,threshold 0.5,0.8
+300,165,0.6114478114478115,0.503030303030303,0.274074074074074,0.6285521885521885,"VLM embedding probe, trained on DROID",VLM sample (all),,0.5333333333333333
+50,40,0.5,0.0,1.0,0.55,"VLM embedding probe, trained on DROID",VLM sample human-labelled,,0.725

@@ -1,0 +1,11 @@
+op_cat,n,crowd_matches_operator,crowd_matches_other_only
+"Fold, spread out, or clump",537,0.615,0.047
+Hang or unhang,565,0.356,0.065
+Move lid on or off,843,0.763,0.007
+Open or close hinged,779,0.751,0.135
+Open or close slidable,859,0.882,0.055
+Press button,498,0.763,0.094
+Turn twistable,288,0.427,0.035
+Use cloth to clean,374,0.666,0.016
+Use cup to pour,333,0.937,0.003
+Use object to stir,101,0.822,0.04

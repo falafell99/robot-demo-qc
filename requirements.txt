@@ -1,0 +1,18 @@
+# Pinned 2026-12-10, Python 3.13. Resolves as one set with pip (checked with pip install --dry-run).
+# Core analysis (proprio features, classifiers, tables, figures):
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+h5py==3.14.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+matplotlib==3.11.2
+tabulate==0.10.0
+# VLM judge (Gemma-4-E2B-it on CPU):
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.27.0
+accelerate==1.16.0
+# Only for reading UCSD / Open X-Embodiment TFRecords:
+tensorflow-cpu==2.22.0

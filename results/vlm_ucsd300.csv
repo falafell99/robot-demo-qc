@@ -1,0 +1,301 @@
+key,uuid,instruction,good,p_yes,yes_no_mass,model_sec,n_tokens
+38.p_68|place the pot in the sink,38.p_68,place the pot in the sink,0,0.0017007222631946206,0.9999991059303284,11.140346050262451,1122
+13.p_117|place the pot in the sink,13.p_117,place the pot in the sink,0,0.005911069922149181,0.9999990463256836,11.929379224777222,1122
+37.p_131|place the pot in the sink,37.p_131,place the pot in the sink,0,0.00970847811549902,0.9999978542327881,12.473674535751343,1122
+14.p_143|place the pot in the sink,14.p_143,place the pot in the sink,0,0.01406362559646368,0.9999987483024597,12.966660022735596,1122
+26.p_147|place the pot in the sink,26.p_147,place the pot in the sink,0,0.020332355052232742,0.9999988079071045,29.91974687576294,1122
+151.p_159|place the pot in the sink,151.p_159,place the pot in the sink,1,0.014063626527786255,0.9999982714653015,41.324113845825195,1122
+21.p_163|place the pot in the sink,21.p_163,place the pot in the sink,0,0.025957360863685608,0.9999985694885254,22.840942859649658,1122
+12.p_165|place the pot in the sink,12.p_165,place the pot in the sink,0,0.0035936033818870783,0.999998927116394,12.22480297088623,1122
+11.p_266|place the pot in the sink,11.p_266,place the pot in the sink,0,0.033085983246564865,0.9999979734420776,12.097059488296509,1122
+129.p_268|place the pot in the sink,129.p_268,place the pot in the sink,1,0.000487857119878754,0.9999969601631165,11.584030628204346,1122
+28.p_289|place the pot in the sink,28.p_289,place the pot in the sink,0,0.0019267344614490867,0.9999986886978149,11.168467283248901,1122
+35.p_296|place the pot in the sink,35.p_296,place the pot in the sink,0,0.0024726230185478926,0.9999987483024597,11.715030908584595,1122
+17.p_324|place the pot in the sink,17.p_324,place the pot in the sink,0,0.0011695103021338582,0.9999991059303284,11.946640729904175,1122
+10.p_335|place the pot in the sink,10.p_335,place the pot in the sink,0,0.022977374494075775,0.9999984502792358,10.398916006088257,1122
+4.p_454|place the pot in the sink,4.p_454,place the pot in the sink,0,0.000552778656128794,0.999998927116394,10.234312534332275,1122
+9.p_468|place the pot in the sink,9.p_468,place the pot in the sink,0,0.00015843626169953495,0.9999989867210388,11.360910177230835,1122
+36.p_485|place the pot in the sink,36.p_485,place the pot in the sink,0,0.0031726823654025793,0.9999985098838806,12.413120031356812,1122
+34.p_524|place the pot in the sink,34.p_524,place the pot in the sink,0,0.008577488362789154,0.9999988079071045,11.49220061302185,1122
+120.p_540|place the pot in the sink,120.p_540,place the pot in the sink,1,0.0007096701883710921,0.9999983310699463,12.51078486442566,1122
+149.p_551|place the pot in the sink,149.p_551,place the pot in the sink,0,0.0035936019849032164,0.9999983906745911,10.95247769355774,1122
+16.p_624|place the pot in the sink,16.p_624,place the pot in the sink,0,0.0019267351599410176,0.9999983310699463,11.012398719787598,1122
+3.p_659|place the pot in the sink,3.p_659,place the pot in the sink,0,0.00026119028916582465,0.9999991059303284,11.79415488243103,1122
+127.p_705|place the pot in the sink,127.p_705,place the pot in the sink,1,0.0013250223128125072,0.9999985694885254,12.207139730453491,1122
+23.p_741|place the pot in the sink,23.p_741,place the pot in the sink,0,0.0046095713041722775,0.9999989867210388,12.7072274684906,1122
+137.p_744|place the pot in the sink,137.p_744,place the pot in the sink,1,0.00247262348420918,0.9999985098838806,12.808828353881836,1122
+32.p_794|place the pot in the sink,32.p_794,place the pot in the sink,0,0.025957364588975906,0.9999985694885254,12.495121002197266,1122
+2.p_813|place the pot in the sink,2.p_813,place the pot in the sink,0,0.0005527785397134721,0.9999986290931702,11.947617530822754,1122
+30.p_839|place the pot in the sink,30.p_839,place the pot in the sink,0,0.007577241398394108,0.9999992251396179,11.66705846786499,1122
+1.p_879|place the pot in the sink,1.p_879,place the pot in the sink,0,0.00037998449988663197,0.9999991655349731,10.264389991760254,1122
+24.p_907|place the pot in the sink,24.p_907,place the pot in the sink,0,0.0010322310263291001,0.9999990463256836,11.577661752700806,1122
+178.p_937|place the pot in the sink,178.p_937,place the pot in the sink,1,0.0007096703047864139,0.9999982118606567,12.024835109710693,1122
+113.p_948|place the pot in the sink,113.p_948,place the pot in the sink,1,0.002800927497446537,0.9999980926513672,12.282146692276001,1122
+6.p_958|place the pot in the sink,6.p_958,place the pot in the sink,0,0.0028009270317852497,0.9999988675117493,12.664839267730713,1122
+15.p_965|place the pot in the sink,15.p_965,place the pot in the sink,0,0.010986944660544395,0.9999985098838806,11.957124710083008,1122
+31.p_1001|place the pot in the sink,31.p_1001,place the pot in the sink,0,0.0075772409327328205,0.9999988675117493,11.17644214630127,1122
+25.p_1006|place the pot in the sink,25.p_1006,place the pot in the sink,0,0.0035936019849032164,0.9999992847442627,12.070252895355225,1122
+18.p_1025|place the pot in the sink,18.p_1025,place the pot in the sink,0,0.0009110512910410762,0.9999988079071045,12.306928396224976,1122
+22.p_1066|place the pot in the sink,22.p_1066,place the pot in the sink,0,0.003172682598233223,0.999998927116394,12.155528545379639,1122
+175.p_1120|place the pot in the sink,175.p_1120,place the pot in the sink,1,0.0024726225528866053,0.9999988675117493,12.279809474945068,1122
+5.p_1128|place the pot in the sink,5.p_1128,place the pot in the sink,0,5.144220631336793e-05,0.9999992847442627,12.34794807434082,1122
+132.p_1154|place the pot in the sink,132.p_1154,place the pot in the sink,1,0.0001398220338160172,0.9999990463256836,12.605709314346313,1122
+27.p_1155|place the pot in the sink,27.p_1155,place the pot in the sink,0,0.00970847811549902,0.9999987483024597,12.739103555679321,1122
+33.p_1188|place the pot in the sink,33.p_1188,place the pot in the sink,0,0.0003799844125751406,0.9999984502792358,12.520381927490234,1122
+133.p_1205|place the pot in the sink,133.p_1205,place the pot in the sink,1,0.0019267345778644085,0.9999985098838806,12.458240985870361,1122
+7.p_1224|place the pot in the sink,7.p_1224,place the pot in the sink,0,0.0013250223128125072,0.9999989867210388,12.01813292503357,1122
+19.p_1256|place the pot in the sink,19.p_1256,place the pot in the sink,0,0.0002959572011604905,0.9999991059303284,12.06914758682251,1122
+20.p_1301|place the pot in the sink,20.p_1301,place the pot in the sink,0,0.012431653216481209,0.9999982714653015,12.468655586242676,1122
+84.p_1323|place the pot in the sink,84.p_1323,place the pot in the sink,0,0.020332355052232742,0.9999979734420776,12.242255926132202,1122
+29.p_1326|place the pot in the sink,29.p_1326,place the pot in the sink,0,0.012431653216481209,0.9999983906745911,12.658509254455566,1122
+8.p_1332|place the pot in the sink,8.p_1332,place the pot in the sink,0,0.0066928500309586525,0.9999983906745911,12.266000747680664,1122
+78.p_1237|pick up the red object from the table,78.p_1237,pick up the red object from the table,1,0.0002453695342410356,0.9999985694885254,11.818685054779053,1124
+253.p_967|pick up the red object from the table,253.p_967,pick up the red object from the table,1,0.0003799843543674797,0.9999990463256836,12.98191785812378,1124
+261.p_136|pick up the red object from the table,261.p_136,pick up the red object from the table,1,0.0010322313755750656,0.9999985694885254,11.812025308609009,1124
+333.p_786|pick up the red object from the table,333.p_786,pick up the red object from the table,1,0.000261190376477316,0.999998927116394,11.35770320892334,1124
+83.p_561|pick up the red object from the table,83.p_561,pick up the red object from the table,1,0.00037998444167897105,0.9999985098838806,10.72911024093628,1124
+273.p_1053|pick up the red object from the table,273.p_1053,pick up the red object from the table,1,0.00026119034737348557,0.9999979734420776,11.64629864692688,1124
+477.p_1216|pick up the red object from the table,477.p_1216,pick up the red object from the table,1,0.0002611902018543333,0.9999986886978149,11.99963903427124,1124
+43.p_1302|pick up the red object from the table,43.p_1302,pick up the red object from the table,1,0.00116951041854918,0.9999985098838806,10.086343050003052,1124
+276.p_827|pick up the red object from the table,276.p_827,pick up the red object from the table,1,0.000552778656128794,0.9999985694885254,11.595070600509644,1124
+270.p_1241|pick up the red object from the table,270.p_1241,pick up the red object from the table,1,0.0010322309099137783,0.9999979734420776,11.938405513763428,1124
+160.p_483|pick up the red object from the table,160.p_483,pick up the red object from the table,1,5.8291272580390796e-05,0.9999991059303284,12.09707522392273,1124
+72.p_1352|pick up the red object from the table,72.p_1352,pick up the red object from the table,1,0.0003799845580942929,0.9999983310699463,12.898671865463257,1124
+508.p_170|pick up the red object from the table,508.p_170,pick up the red object from the table,1,0.000458312890259549,0.9999974966049194,12.074497699737549,1124
+450.p_79|pick up the red object from the table,450.p_79,pick up the red object from the table,1,0.00043055706191807985,0.9999985694885254,11.589162111282349,1124
+30.p_238|pick up the red object from the table,30.p_238,pick up the red object from the table,1,0.00017952789494302124,0.9999990463256836,12.058725118637085,1124
+131.p_1342|place the pot in the sink,131.p_1342,place the pot in the sink,1,0.004070138093084097,0.9999986290931702,11.52990436553955,1122
+44.p_444|pick up the red object from the table,44.p_444,pick up the red object from the table,1,0.0002611901727505028,0.9999986290931702,12.117483377456665,1124
+385.p_951|pick up the red object from the table,385.p_951,pick up the red object from the table,1,0.000552778597921133,0.9999982714653015,12.0326406955719,1124
+70.p_728|pick up the red object from the table,70.p_728,pick up the red object from the table,1,0.001501182559877634,0.9999988079071045,12.153016090393066,1124
+231.p_587|pick up the red object from the table,231.p_587,pick up the red object from the table,1,0.0005527785397134721,0.9999983310699463,11.361093521118164,1124
+539.p_352|pick up the red object from the table,539.p_352,pick up the red object from the table,1,0.00013135172775946558,0.9999984502792358,12.09978723526001,1124
+199.p_1252|pick up the red object from the table,199.p_1252,pick up the red object from the table,1,0.0003353500796947628,0.999998152256012,11.274331331253052,1124
+21.p_1239|pick up the red object from the table,21.p_1239,pick up the red object from the table,1,7.03118130331859e-05,0.9999992847442627,11.605030536651611,1124
+384.p_1293|pick up the red object from the table,384.p_1293,pick up the red object from the table,1,0.00048785703256726265,0.999998152256012,10.825497150421143,1124
+378.p_599|pick up the red object from the table,378.p_599,pick up the red object from the table,1,0.00029595702653750777,0.9999988675117493,11.533673763275146,1124
+128.p_586|pick up the red object from the table,128.p_586,pick up the red object from the table,1,4.264747985871509e-05,0.9999995827674866,12.405540227890015,1124
+197.p_236|pick up the red object from the table,197.p_236,pick up the red object from the table,1,0.0009110513492487371,0.9999985694885254,12.21903681755066,1124
+52.p_904|pick up the red object from the table,52.p_904,pick up the red object from the table,1,0.00433150352910161,0.9999984502792358,11.291910886764526,1124
+320.p_164|pick up the red object from the table,320.p_164,pick up the red object from the table,1,0.00026119028916582465,0.9999991655349731,11.87952446937561,1124
+248.p_423|pick up the red object from the table,248.p_423,pick up the red object from the table,1,0.0009110514656640589,0.9999984502792358,11.630479335784912,1124
+485.p_804|pick up the red object from the table,485.p_804,pick up the red object from the table,1,2.9311549951671623e-05,0.9999991059303284,12.337122678756714,1124
+6.p_21|pick up the red object from the table,6.p_21,pick up the red object from the table,1,0.000552778597921133,0.9999976754188538,12.000070333480835,1124
+488.p_1193|pick up the red object from the table,488.p_1193,pick up the red object from the table,1,0.0006263340474106371,0.9999974370002747,12.254902839660645,1124
+229.p_754|pick up the red object from the table,229.p_754,pick up the red object from the table,1,0.0002959569392260164,0.9999983906745911,13.533031463623047,1124
+206.p_1097|pick up the red object from the table,206.p_1097,pick up the red object from the table,1,0.001501181861385703,0.9999987483024597,30.194969177246094,1124
+420.p_1250|pick up the red object from the table,420.p_1250,pick up the red object from the table,1,9.610235429136083e-05,0.9999985694885254,12.552796840667725,1124
+29.p_1085|pick up the red object from the table,29.p_1085,pick up the red object from the table,1,0.000552778597921133,0.9999988675117493,12.013514518737793,1124
+448.p_1118|pick up the red object from the table,448.p_1118,pick up the red object from the table,1,0.0009110511164180934,0.9999991655349731,11.843561887741089,1124
+510.p_563|pick up the red object from the table,510.p_563,pick up the red object from the table,1,2.1444944650284015e-05,0.9999991655349731,12.477800846099854,1124
+40.p_229|pick up the red object from the table,40.p_229,pick up the red object from the table,1,0.00017952790949493647,0.999998927116394,12.762672901153564,1124
+41.p_593|pick up the red object from the table,41.p_593,pick up the red object from the table,1,0.000709670246578753,0.9999985098838806,12.617165088653564,1124
+123.p_731|pick up the red object from the table,123.p_731,pick up the red object from the table,1,0.0002959569392260164,0.9999991655349731,12.572023868560791,1124
+496.p_349|pick up the red object from the table,496.p_349,pick up the red object from the table,1,0.0002034270146396011,0.9999984502792358,12.216186285018921,1124
+373.p_938|pick up the red object from the table,373.p_938,pick up the red object from the table,1,0.0007096704794093966,0.9999989867210388,11.825188159942627,1124
+344.p_1292|pick up the red object from the table,344.p_1292,pick up the red object from the table,1,0.00026119028916582465,0.9999983310699463,11.695372104644775,1124
+1.p_1009|pick up the red object from the table,1.p_1009,pick up the red object from the table,1,0.0004305568872950971,0.9999980330467224,12.29834532737732,1124
+469.p_383|pick up the red object from the table,469.p_383,pick up the red object from the table,1,0.00033535005059093237,0.9999991655349731,12.094499111175537,1124
+102.p_779|pick up the red object from the table,102.p_779,pick up the red object from the table,1,0.0007096703047864139,0.9999988675117493,12.565602540969849,1124
+498.p_966|pick up the red object from the table,498.p_966,pick up the red object from the table,1,0.0002611901727505028,0.9999979138374329,12.558602571487427,1124
+115.p_366|pick up the red object from the table,115.p_366,pick up the red object from the table,1,0.0006263340474106371,0.9999986290931702,12.22179365158081,1124
+483.p_30|pick up the red object from the table,483.p_30,pick up the red object from the table,1,0.0010322310263291001,0.9999984502792358,11.703738927841187,1124
+293.p_1243|pick up the red object from the table,293.p_1243,pick up the red object from the table,1,0.00048785703256726265,0.9999983906745911,11.781676054000854,1124
+396.p_1184|pick up the red object from the table,396.p_1184,pick up the red object from the table,1,0.0011695103021338582,0.9999982714653015,11.707761764526367,1124
+400.p_671|pick up the red object from the table,400.p_671,pick up the red object from the table,1,0.0004305569746065885,0.9999985694885254,12.524131536483765,1124
+128.p_875|pick up the red object from the table,128.p_875,pick up the red object from the table,1,0.00017952789494302124,0.9999989867210388,12.057552576065063,1124
+372.p_33|pick up the red object from the table,372.p_33,pick up the red object from the table,1,0.0015011824434623122,0.9999988675117493,12.336692810058594,1124
+87.p_753|pick up the red object from the table,87.p_753,pick up the red object from the table,1,0.00033535019611008465,0.9999986886978149,12.655128717422485,1124
+175.p_660|pick up the red object from the table,175.p_660,pick up the red object from the table,1,0.00023050665913615376,0.9999992251396179,11.484156370162964,1124
+455.p_1240|pick up the red object from the table,455.p_1240,pick up the red object from the table,1,0.0010322310263291001,0.9999982714653015,12.328129291534424,1124
+386.p_605|pick up the red object from the table,386.p_605,pick up the red object from the table,1,0.0002034269564319402,0.9999987483024597,12.586596250534058,1124
+462.p_1115|pick up the red object from the table,462.p_1115,pick up the red object from the table,1,0.00037998449988663197,0.9999983310699463,12.451226472854614,1124
+528.p_100|pick up the red object from the table,528.p_100,pick up the red object from the table,1,0.0007096703047864139,0.9999987483024597,12.216577768325806,1124
+246.p_1059|pick up the red object from the table,246.p_1059,pick up the red object from the table,1,0.0019267346942797303,0.9999986290931702,11.09459400177002,1124
+286.p_1273|pick up the red object from the table,286.p_1273,pick up the red object from the table,1,0.0015011820942163467,0.9999982714653015,11.828608751296997,1124
+95.p_1103|pick up the red object from the table,95.p_1103,pick up the red object from the table,1,0.0003799845289904624,0.9999982714653015,11.661158084869385,1124
+477.p_397|pick up the red object from the table,477.p_397,pick up the red object from the table,1,0.0004305568872950971,0.9999992251396179,12.005107641220093,1124
+182.p_569|pick up the red object from the table,182.p_569,pick up the red object from the table,1,0.0002305066300323233,0.9999992251396179,10.739521741867065,1124
+58.p_656|pick up the red object from the table,58.p_656,pick up the red object from the table,1,0.0011695101857185364,0.9999985098838806,11.41084599494934,1124
+73.p_389|pick up the red object from the table,73.p_389,pick up the red object from the table,1,0.0002611901727505028,0.9999986886978149,12.25544786453247,1124
+97.p_199|pick up the red object from the table,97.p_199,pick up the red object from the table,1,0.0003353499050717801,0.9999986290931702,11.981248378753662,1124
+273.p_1340|pick up the red object from the table,273.p_1340,pick up the red object from the table,1,0.00043055691639892757,0.9999990463256836,12.469542503356934,1124
+134.p_103|pick up the red object from the table,134.p_103,pick up the red object from the table,1,0.0004305570328142494,0.9999986290931702,12.411963939666748,1124
+275.p_326|pick up the red object from the table,275.p_326,pick up the red object from the table,1,0.0009110514656640589,0.9999985098838806,12.964229345321655,1124
+94.p_699|pick up the red object from the table,94.p_699,pick up the red object from the table,1,0.00043055700371041894,0.9999986886978149,12.32400894165039,1124
+138.p_40|pick up the red object from the table,138.p_40,pick up the red object from the table,1,5.1442228141240776e-05,0.9999997019767761,11.618196725845337,1124
+360.p_269|pick up the red object from the table,360.p_269,pick up the red object from the table,1,0.0011695103021338582,0.9999988079071045,10.83755373954773,1124
+531.p_192|pick up the red object from the table,531.p_192,pick up the red object from the table,1,0.0002959571429528296,0.9999978542327881,11.075717449188232,1124
+29.p_790|pick up the red object from the table,29.p_790,pick up the red object from the table,1,0.0010322313755750656,0.9999986290931702,11.486831665039062,1124
+401.p_581|pick up the red object from the table,401.p_581,pick up the red object from the table,1,0.00048785709077492356,0.9999984502792358,11.924027919769287,1124
+230.p_371|pick up the red object from the table,230.p_371,pick up the red object from the table,1,0.0009110511164180934,0.9999986886978149,12.513123989105225,1124
+351.p_150|pick up the red object from the table,351.p_150,pick up the red object from the table,1,0.00037998444167897105,0.9999983906745911,12.044982194900513,1124
+71.p_1080|pick up the red object from the table,71.p_1080,pick up the red object from the table,1,0.00014883851690683514,0.9999989867210388,11.371453046798706,1124
+352.p_772|pick up the red object from the table,352.p_772,pick up the red object from the table,1,0.002182716503739357,0.9999980926513672,12.004008054733276,1124
+445.p_185|pick up the red object from the table,445.p_185,pick up the red object from the table,1,0.0008040860411711037,0.9999983906745911,11.688189268112183,1124
+171.p_602|pick up the red object from the table,171.p_602,pick up the red object from the table,1,0.0008040859247557819,0.9999988675117493,12.08172082901001,1124
+59.p_1348|pick up the red object from the table,59.p_1348,pick up the red object from the table,1,0.0009110516402870417,0.9999988079071045,12.392418146133423,1124
+514.p_428|pick up the red object from the table,514.p_428,pick up the red object from the table,1,0.0001584360870765522,0.9999983310699463,12.38147783279419,1124
+112.p_249|place the pot in the sink,112.p_249,place the pot in the sink,1,0.0031726830638945103,0.9999982714653015,11.760959386825562,1122
+211.p_911|pick up the red object from the table,211.p_911,pick up the red object from the table,1,0.0003353501087985933,0.9999988675117493,11.881853818893433,1124
+412.p_898|pick up the red object from the table,412.p_898,pick up the red object from the table,1,0.00048785709077492356,0.9999986290931702,12.673559427261353,1124
+105.p_837|pick up the red object from the table,105.p_837,pick up the red object from the table,1,0.00012339456588961184,0.9999986886978149,12.49454927444458,1124
+572.p_635|pick up the red object from the table,572.p_635,pick up the red object from the table,1,0.0009110510000027716,0.9999982714653015,13.074780225753784,1124
+485.p_304|pick up the red object from the table,485.p_304,pick up the red object from the table,1,0.0003353501670062542,0.9999987483024597,13.291423320770264,1124
+168.p_735|pick up the red object from the table,168.p_735,pick up the red object from the table,1,0.00016865268116816878,0.999997615814209,12.12561583518982,1124
+497.p_737|pick up the red object from the table,497.p_737,pick up the red object from the table,1,0.0006263338727876544,0.9999986290931702,11.868371486663818,1124
+338.p_983|pick up the red object from the table,338.p_983,pick up the red object from the table,1,0.004609572235494852,0.999998152256012,11.952245235443115,1124
+211.p_1058|pick up the red object from the table,211.p_1058,pick up the red object from the table,1,0.00026119023095816374,0.9999983906745911,12.44913101196289,1124
+140.p_1280|place the pot in the sink,140.p_1280,place the pot in the sink,1,0.000626334163825959,0.999998152256012,12.080164670944214,1122
+371.p_648|pick up the red object from the table,371.p_648,pick up the red object from the table,1,0.0003353501087985933,0.9999988675117493,10.614353895187378,1124
+172.p_669|pick up the red object from the table,172.p_669,pick up the red object from the table,1,0.000552778597921133,0.9999982118606567,11.248229265213013,1124
+127.p_1320|pick up the red object from the table,127.p_1320,pick up the red object from the table,1,0.00026119043468497694,0.9999988079071045,12.394084453582764,1124
+557.p_736|pick up the red object from the table,557.p_736,pick up the red object from the table,1,0.002472625346854329,0.9999979138374329,11.960618257522583,1124
+332.p_246|pick up the red object from the table,332.p_246,pick up the red object from the table,1,0.00026119034737348557,0.9999980926513672,11.744874000549316,1124
+479.p_887|pick up the red object from the table,479.p_887,pick up the red object from the table,1,0.0010322309099137783,0.999997615814209,11.683014392852783,1124
+293.p_1201|pick up the red object from the table,293.p_1201,pick up the red object from the table,1,0.00037998449988663197,0.9999986886978149,11.921681880950928,1124
+492.p_503|pick up the red object from the table,492.p_503,pick up the red object from the table,1,0.00013982206291984767,0.9999988675117493,12.580413579940796,1124
+157.p_4|pick up the red object from the table,157.p_4,pick up the red object from the table,1,0.00033534993417561054,0.9999985098838806,12.129889249801636,1124
+151.p_795|pick up the red object from the table,151.p_795,pick up the red object from the table,1,0.0010322313755750656,0.9999988079071045,10.274216175079346,1124
+471.p_361|pick up the red object from the table,471.p_361,pick up the red object from the table,1,0.0003353501670062542,0.9999988079071045,12.443988561630249,1124
+126.p_26|pick up the red object from the table,126.p_26,pick up the red object from the table,1,0.0011695100693032146,0.9999984502792358,12.118459701538086,1124
+204.p_798|pick up the red object from the table,204.p_798,pick up the red object from the table,1,0.0006263340474106371,0.999998927116394,11.762590408325195,1124
+378.p_329|pick up the red object from the table,378.p_329,pick up the red object from the table,1,0.00023050660092849284,0.9999985694885254,11.010314464569092,1124
+466.p_860|pick up the red object from the table,466.p_860,pick up the red object from the table,1,0.0008040859247557819,0.9999988079071045,10.885259866714478,1124
+39.p_1088|pick up the red object from the table,39.p_1088,pick up the red object from the table,1,0.000552778656128794,0.9999979138374329,10.796533584594727,1124
+133.p_474|pick up the red object from the table,133.p_474,pick up the red object from the table,1,0.0002959571429528296,0.9999978542327881,10.795060873031616,1124
+63.p_255|pick up the red object from the table,63.p_255,pick up the red object from the table,1,0.0005527785397134721,0.9999992251396179,10.80654001235962,1124
+475.p_441|pick up the red object from the table,475.p_441,pick up the red object from the table,1,0.000626334105618298,0.9999987483024597,11.560519218444824,1124
+332.p_166|pick up the red object from the table,332.p_166,pick up the red object from the table,1,7.484620437026024e-05,0.999998927116394,11.885376453399658,1124
+536.p_761|pick up the red object from the table,536.p_761,pick up the red object from the table,1,0.0002959569392260164,0.9999991059303284,11.624265909194946,1124
+214.p_961|pick up the red object from the table,214.p_961,pick up the red object from the table,1,0.0003353501670062542,0.9999986886978149,11.636228322982788,1124
+444.p_666|pick up the red object from the table,444.p_666,pick up the red object from the table,1,0.00026119023095816374,0.9999983906745911,11.235915422439575,1124
+353.p_709|pick up the red object from the table,353.p_709,pick up the red object from the table,1,0.0003799845580942929,0.9999984502792358,10.825880527496338,1124
+279.p_844|pick up the red object from the table,279.p_844,pick up the red object from the table,1,0.0003799843543674797,0.9999982118606567,11.343312501907349,1124
+82.p_1349|pick up the red object from the table,82.p_1349,pick up the red object from the table,1,0.0004305568872950971,0.9999991655349731,11.035249948501587,1124
+341.p_972|pick up the red object from the table,341.p_972,pick up the red object from the table,1,0.0007096703047864139,0.9999983310699463,11.18799877166748,1124
+347.p_1236|pick up the red object from the table,347.p_1236,pick up the red object from the table,0,0.0002034268545685336,0.9999991059303284,10.495291233062744,1124
+62.p_950|place the pot in the sink,62.p_950,place the pot in the sink,0,0.0035936026833951473,0.9999986290931702,10.709204912185669,1122
+432.p_27|pick up the red object from the table,432.p_27,pick up the red object from the table,0,0.00021654405281879008,0.9999983906745911,9.968893766403198,1124
+294.p_62|pick up the red object from the table,294.p_62,pick up the red object from the table,0,0.00014883851690683514,0.9999991655349731,11.338229179382324,1124
+543.p_300|pick up the red object from the table,543.p_300,pick up the red object from the table,0,0.00020342689822427928,0.9999961853027344,11.49021029472351,1124
+466.p_158|pick up the red object from the table,466.p_158,pick up the red object from the table,0,0.000487857119878754,0.9999985694885254,11.908165693283081,1124
+338.p_614|pick up the red object from the table,338.p_614,pick up the red object from the table,0,0.00013135180051904172,0.9999990463256836,11.417644739151001,1124
+281.p_152|pick up the red object from the table,281.p_152,pick up the red object from the table,0,0.00019110429275315255,0.9999988675117493,10.93587064743042,1124
+237.p_1328|pick up the red object from the table,237.p_1328,pick up the red object from the table,0,0.000552778656128794,0.9999985098838806,10.79493522644043,1124
+390.p_57|pick up the red object from the table,390.p_57,pick up the red object from the table,0,0.0003569706459529698,0.9999991059303284,11.115957498550415,1124
+312.p_489|pick up the red object from the table,312.p_489,pick up the red object from the table,0,7.031182758510113e-05,0.9999991059303284,9.71724557876587,1124
+96.p_676|place the pot in the sink,96.p_676,place the pot in the sink,0,0.0008040860411711037,0.9999989867210388,9.554105758666992,1122
+177.p_693|place the pot in the sink,177.p_693,place the pot in the sink,0,7.484619709430262e-05,0.9999990463256836,10.649781227111816,1122
+417.p_333|pick up the red object from the table,417.p_333,pick up the red object from the table,0,0.00020342702919151634,0.9999992251396179,10.406738519668579,1124
+267.p_78|pick up the red object from the table,267.p_78,pick up the red object from the table,0,0.00048785709077492356,0.9999985694885254,10.118744850158691,1124
+152.p_1303|place the pot in the sink,152.p_1303,place the pot in the sink,0,0.0009110511746257544,0.9999983906745911,9.975268840789795,1122
+67.p_719|pick up the red object from the table,67.p_719,pick up the red object from the table,0,0.0001088968783733435,0.9999987483024597,10.490078687667847,1124
+268.p_850|pick up the red object from the table,268.p_850,pick up the red object from the table,0,0.0003353501670062542,0.9999977946281433,11.35347032546997,1124
+297.p_884|pick up the red object from the table,297.p_884,pick up the red object from the table,0,0.00016865276847966015,0.9999991655349731,11.160358667373657,1124
+133.p_215|pick up the red object from the table,133.p_215,pick up the red object from the table,0,0.00033535013790242374,0.9999983310699463,10.114755153656006,1124
+462.p_702|pick up the red object from the table,462.p_702,pick up the red object from the table,0,0.00048785703256726265,0.9999991059303284,10.434284448623657,1124
+242.p_1300|pick up the red object from the table,242.p_1300,pick up the red object from the table,0,0.0015011826762929559,0.9999989867210388,11.374186754226685,1124
+113.p_617|pick up the red object from the table,113.p_617,pick up the red object from the table,0,0.00035697067505680025,0.9999986290931702,10.92834758758545,1124
+187.p_642|place the pot in the sink,187.p_642,place the pot in the sink,0,0.0007096704794093966,0.9999975562095642,10.034408569335938,1122
+425.p_1146|pick up the red object from the table,425.p_1146,pick up the red object from the table,0,0.00029595702653750777,0.9999988675117493,10.447997093200684,1124
+284.p_449|pick up the red object from the table,284.p_449,pick up the red object from the table,0,0.00037998449988663197,0.9999984502792358,11.058500528335571,1124
+43.p_299|place the pot in the sink,43.p_299,place the pot in the sink,0,0.005911069922149181,0.9999986886978149,10.131447792053223,1122
+274.p_102|pick up the red object from the table,274.p_102,pick up the red object from the table,0,0.0013250228948891163,0.9999984502792358,10.830026149749756,1124
+446.p_733|pick up the red object from the table,446.p_733,pick up the red object from the table,0,0.0023231629747897387,0.9999982714653015,10.5418381690979,1124
+561.p_1021|pick up the green object from the table,561.p_1021,pick up the green object from the table,0,1.8162328387916205e-06,0.9999993443489075,10.094938516616821,1124
+250.p_18|pick up the red object from the table,250.p_18,pick up the red object from the table,0,0.0019267344614490867,0.9999988675117493,10.081043004989624,1124
+203.p_473|pick up the red object from the table,203.p_473,pick up the red object from the table,0,0.0009110511164180934,0.9999977350234985,10.138932704925537,1124
+516.p_922|pick up the red object from the table,516.p_922,pick up the red object from the table,0,0.00013135175686329603,0.9999943971633911,10.917747974395752,1124
+262.p_1270|pick up the red object from the table,262.p_1270,pick up the red object from the table,0,0.002800928195938468,0.9999987483024597,10.885202407836914,1124
+154.p_1208|place the pot in the sink,154.p_1208,place the pot in the sink,0,0.053403340280056,0.9999961256980896,10.321555614471436,1122
+153.p_1079|place the pot in the sink,153.p_1079,place the pot in the sink,0,0.0002959569392260164,0.9999990463256836,10.044142484664917,1122
+405.p_508|pick up the red object from the table,405.p_508,pick up the red object from the table,0,0.0003353500796947628,0.9999990463256836,10.62770938873291,1124
+150.p_1037|pick up the red object from the table,150.p_1037,pick up the red object from the table,0,0.0001584361889399588,0.9999987483024597,10.90373945236206,1124
+186.p_974|place the pot in the sink,186.p_974,place the pot in the sink,0,0.001325022429227829,0.999997615814209,10.547790765762329,1122
+312.p_979|pick up the red object from the table,312.p_979,pick up the red object from the table,0,5.144222450326197e-05,0.9999979138374329,10.421121597290039,1124
+125.p_570|pick up the red object from the table,125.p_570,pick up the red object from the table,0,0.0009110511164180934,0.9999992251396179,9.814798593521118,1124
+68.p_1165|place the pot in the sink,68.p_1165,place the pot in the sink,0,0.00116951041854918,0.9999985694885254,10.631805419921875,1122
+461.p_436|pick up the red object from the table,461.p_436,pick up the red object from the table,0,0.00029595696832984686,0.9999991059303284,11.094768047332764,1124
+531.p_2|pick up the red object from the table,531.p_2,pick up the red object from the table,0,0.00043055700371041894,0.9999985694885254,10.73336935043335,1124
+247.p_964|pick up the red object from the table,247.p_964,pick up the red object from the table,0,0.00014883841504342854,0.9999986886978149,10.686577796936035,1124
+366.p_1060|pick up the red object from the table,366.p_1060,pick up the red object from the table,0,0.00029595696832984686,0.9999990463256836,10.229190587997437,1124
+168.p_823|pick up the red object from the table,168.p_823,pick up the red object from the table,0,0.00033534999238327146,0.9999993443489075,10.294623613357544,1124
+422.p_1171|pick up the red object from the table,422.p_1171,pick up the red object from the table,0,0.0006263339892029762,0.9999985694885254,10.442360639572144,1124
+316.p_730|pick up the red object from the table,316.p_730,pick up the red object from the table,0,0.00043055712012574077,0.9999982714653015,10.44493317604065,1124
+102.p_478|place the pot in the sink,102.p_478,place the pot in the sink,0,0.0005527785397134721,0.9999976754188538,9.273932218551636,1122
+6.p_1044|pick up the red object from the table,6.p_1044,pick up the red object from the table,0,0.0001686527393758297,0.9999990463256836,9.126946926116943,1124
+41.p_739|pick up the red object from the table,41.p_739,pick up the red object from the table,0,0.0006667025154456496,0.999998152256012,10.300342321395874,1124
+92.p_573|place the pot in the sink,92.p_573,place the pot in the sink,0,0.0013250221963971853,0.9999986886978149,10.590815782546997,1122
+349.p_1064|pick up the red object from the table,349.p_1064,pick up the red object from the table,0,0.0010322309099137783,0.9999986290931702,9.620503187179565,1124
+26.p_612|pick up the red object from the table,26.p_612,pick up the red object from the table,0,0.0003799845289904624,0.9999983310699463,8.825729370117188,1124
+49.p_1337|pick up the red object from the table,49.p_1337,pick up the red object from the table,0,0.0035936045460402966,0.9999982118606567,9.043576717376709,1124
+260.p_1101|pick up the red object from the table,260.p_1101,pick up the red object from the table,0,0.0007096704794093966,0.9999983906745911,8.524394035339355,1124
+522.p_398|pick up the red object from the table,522.p_398,pick up the red object from the table,0,0.00043055700371041894,0.9999989867210388,8.535989999771118,1124
+199.p_618|pick up the red object from the table,199.p_618,pick up the red object from the table,0,0.004331504460424185,0.9999982714653015,9.380745649337769,1124
+235.p_720|pick up the red object from the table,235.p_720,pick up the red object from the table,0,0.000911051407456398,0.9999983906745911,9.716450214385986,1124
+549.p_953|pick up the red object from the table,549.p_953,pick up the red object from the table,0,0.0013250223128125072,0.999997615814209,10.726389408111572,1124
+551.p_462|pick up the red object from the table,551.p_462,pick up the red object from the table,0,0.00043055700371041894,0.9999986290931702,9.817074537277222,1124
+484.p_173|pick up the red object from the table,484.p_173,pick up the red object from the table,0,2.6425925625517266e-06,0.9999994039535522,9.747453451156616,1124
+492.p_353|pick up the red object from the table,492.p_353,pick up the red object from the table,0,0.0003569705586414784,0.9999969005584717,9.633742809295654,1124
+89.p_1191|pick up the red object from the table,89.p_1191,pick up the red object from the table,0,0.0006263342220336199,0.9999986886978149,9.736153841018677,1124
+91.p_726|pick up the red object from the table,91.p_726,pick up the red object from the table,0,9.028034401126206e-05,0.9999983906745911,10.485644102096558,1124
+215.p_482|pick up the red object from the table,215.p_482,pick up the red object from the table,0,0.00017952801135834306,0.9999992847442627,10.874242067337036,1124
+589.p_1170|pick up the red object from the table,589.p_1170,pick up the red object from the table,0,0.0007096706540323794,0.999998152256012,10.605890035629272,1124
+334.p_554|pick up the red object from the table,334.p_554,pick up the red object from the table,0,0.00012339460954535753,0.9999992847442627,10.179031610488892,1124
+26.p_1068|pick up the red object from the table,26.p_1068,pick up the red object from the table,0,0.00043055712012574077,0.9999988079071045,90.41581344604492,1124
+95.p_675|place the pot in the sink,95.p_675,place the pot in the sink,0,0.0008040860411711037,0.9999980926513672,11.551151275634766,1122
+247.p_712|pick up the red object from the table,247.p_712,pick up the red object from the table,0,0.0015011823270469904,0.9999986886978149,11.319366693496704,1124
+217.p_939|pick up the red object from the table,217.p_939,pick up the red object from the table,0,0.0002034269564319402,0.9999987483024597,11.558934688568115,1124
+379.p_1042|pick up the red object from the table,379.p_1042,pick up the red object from the table,0,0.000804085866548121,0.9999992847442627,11.452430009841919,1124
+142.p_645|pick up the red object from the table,142.p_645,pick up the red object from the table,0,0.0001022998767439276,0.9999991655349731,10.735856771469116,1124
+48.p_321|place the pot in the sink,48.p_321,place the pot in the sink,0,0.012431653216481209,0.9999977946281433,11.015871286392212,1122
+393.p_1046|pick up the red object from the table,393.p_1046,pick up the red object from the table,0,0.00013135181507095695,0.9999988079071045,10.616071701049805,1124
+124.p_1299|pick up the red object from the table,124.p_1299,pick up the red object from the table,0,0.00013135175686329603,0.9999982714653015,10.614696502685547,1124
+235.p_959|pick up the red object from the table,235.p_959,pick up the red object from the table,0,0.0001488384004915133,0.9999988675117493,11.081154346466064,1124
+287.p_1264|pick up the red object from the table,287.p_1264,pick up the red object from the table,0,0.00019110420544166118,0.9999973177909851,10.696844577789307,1124
+122.p_39|pick up the red object from the table,122.p_39,pick up the red object from the table,0,0.00023050667368806899,0.9999991655349731,10.897575616836548,1124
+360.p_574|pick up the red object from the table,360.p_574,pick up the red object from the table,0,7.967301644384861e-05,0.9999987483024597,10.566745281219482,1124
+441.p_202|pick up the red object from the table,441.p_202,pick up the red object from the table,0,0.0008040859829634428,0.9999987483024597,10.467141151428223,1124
+509.p_553|pick up the red object from the table,509.p_553,pick up the red object from the table,0,8.481101394863799e-05,0.9999977946281433,10.552677869796753,1124
+90.p_988|pick up the red object from the table,90.p_988,pick up the red object from the table,0,0.00024536941782571375,0.9999988675117493,10.447848558425903,1124
+344.p_96|pick up the red object from the table,344.p_96,pick up the red object from the table,0,0.00023050667368806899,0.9999991059303284,10.950833559036255,1124
+162.p_380|pick up the red object from the table,162.p_380,pick up the red object from the table,0,0.0001911042636493221,0.9999989867210388,11.216078281402588,1124
+79.p_1061|place the pot in the sink,79.p_1061,place the pot in the sink,0,0.022977374494075775,0.9999982118606567,11.909465312957764,1122
+3.p_796|pick up the red object from the table,3.p_796,pick up the red object from the table,0,9.610236884327605e-05,0.9999985098838806,11.659030437469482,1124
+41.p_925|place the pot in the sink,41.p_925,place the pot in the sink,0,0.0021827169694006443,0.9999983310699463,11.497409343719482,1122
+336.p_664|pick up the red object from the table,336.p_664,pick up the red object from the table,0,0.0004305570910219103,0.9999988079071045,11.53190565109253,1124
+270.p_920|pick up the red object from the table,270.p_920,pick up the red object from the table,0,0.0004305569746065885,0.9999980926513672,11.369184732437134,1124
+404.p_20|pick up the red object from the table,404.p_20,pick up the red object from the table,0,8.481104305246845e-05,0.9999990463256836,11.296753168106079,1124
+398.p_139|pick up the red object from the table,398.p_139,pick up the red object from the table,0,0.00020342700008768588,0.9999983906745911,10.965479612350464,1124
+504.p_783|pick up the red object from the table,504.p_783,pick up the red object from the table,0,0.0005193049437366426,0.999997079372406,11.571735858917236,1124
+39.p_311|place the pot in the sink,39.p_311,place the pot in the sink,0,0.005220125429332256,0.9999978542327881,11.443888425827026,1122
+499.p_1267|pick up the red object from the table,499.p_1267,pick up the red object from the table,0,0.00013982206291984767,0.9999988079071045,10.76994276046753,1124
+283.p_1339|pick up the red object from the table,283.p_1339,pick up the red object from the table,0,0.0006263340474106371,0.9999985694885254,10.811711072921753,1124
+415.p_919|pick up the red object from the table,415.p_919,pick up the red object from the table,0,0.00012339452223386616,0.9999990463256836,11.480614185333252,1124
+60.p_1072|place the pot in the sink,60.p_1072,place the pot in the sink,0,0.006692851893603802,0.9999986290931702,10.976995468139648,1122
+34.p_1314|pick up the red object from the table,34.p_1314,pick up the red object from the table,0,0.0031726835295557976,0.9999983906745911,11.150567531585693,1124
+220.p_509|pick up the red object from the table,220.p_509,pick up the red object from the table,0,0.00023050665913615376,0.9999991655349731,11.544739484786987,1124
+76.p_1222|place the pot in the sink,76.p_1222,place the pot in the sink,0,0.004609573632478714,0.9999986290931702,11.651247501373291,1122
+192.p_568|place the pot in the sink,192.p_568,place the pot in the sink,0,0.00029595702653750777,0.9999988079071045,11.481061458587646,1122
+327.p_1244|pick up the red object from the table,327.p_1244,pick up the red object from the table,0,8.481102850055322e-05,0.9999992847442627,11.11821961402893,1124
+347.p_890|pick up the red object from the table,347.p_890,pick up the red object from the table,0,9.61023906711489e-05,0.9999991655349731,11.262345790863037,1124
+244.p_628|pick up the red object from the table,244.p_628,pick up the red object from the table,0,0.0007096703629940748,0.9999992251396179,11.37032151222229,1124
+318.p_414|pick up the red object from the table,318.p_414,pick up the red object from the table,0,0.0006263342802412808,0.999997615814209,11.359867811203003,1124
+179.p_1317|place the pot in the sink,179.p_1317,place the pot in the sink,0,0.007577240001410246,0.9999983906745911,11.05774974822998,1122
+83.p_1268|pick up the red object from the table,83.p_1268,pick up the red object from the table,0,0.0002611901727505028,0.9999986886978149,11.502840995788574,1124
+218.p_523|pick up the red object from the table,218.p_523,pick up the red object from the table,0,0.0001313517423113808,0.9999984502792358,12.1131010055542,1124
+281.p_849|pick up the red object from the table,281.p_849,pick up the red object from the table,0,0.0001686526375124231,0.9999969005584717,10.794567823410034,1124
+190.p_1341|place the pot in the sink,190.p_1341,place the pot in the sink,0,0.00015843615983612835,0.9999987483024597,10.730165958404541,1122
+357.p_997|pick up the red object from the table,357.p_997,pick up the red object from the table,0,0.0010322309099137783,0.9999987483024597,11.105542659759521,1124
+299.p_1078|pick up the red object from the table,299.p_1078,pick up the red object from the table,0,0.00020342692732810974,0.9999986886978149,11.086536169052124,1124
+18.p_325|pick up the red object from the table,18.p_325,pick up the red object from the table,0,1.8925151380244642e-05,0.9999988675117493,11.216858386993408,1124
+144.p_146|pick up the red object from the table,144.p_146,pick up the red object from the table,0,0.0009110510582104325,0.9999988079071045,10.821463584899902,1124
+129.p_94|pick up the red object from the table,129.p_94,pick up the red object from the table,0,0.0013250226620584726,0.9999986886978149,11.081676721572876,1124
+513.p_493|pick up the red object from the table,513.p_493,pick up the red object from the table,0,0.0004305568872950971,0.9999977350234985,11.763311624526978,1124
+198.p_360|pick up the red object from the table,198.p_360,pick up the red object from the table,0,0.00010229986946796998,0.9999992251396179,11.649088382720947,1124
+309.p_226|pick up the red object from the table,309.p_226,pick up the red object from the table,0,0.0001795279822545126,0.9999974966049194,11.393116235733032,1124
+85.p_924|place the pot in the sink,85.p_924,place the pot in the sink,0,0.06008664891123772,0.9999963641166687,11.134009838104248,1122
+227.p_374|pick up the red object from the table,227.p_374,pick up the red object from the table,0,0.00020342688367236406,0.999998927116394,11.181636571884155,1124
+164.p_872|pick up the red object from the table,164.p_872,pick up the red object from the table,0,0.0008040856337174773,0.9999990463256836,11.50146222114563,1124
+69.p_74|place the pot in the sink,69.p_74,place the pot in the sink,0,0.0035936019849032164,0.9999983906745911,11.320144414901733,1122

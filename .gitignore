@@ -1,0 +1,14 @@
+data/
+models/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.h5
+*.mp4
+*.npy
+*.tfrecord*
+.env
+.env.*
+*.key
+.DS_Store

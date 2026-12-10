@@ -1,0 +1,13 @@
+task_short,n_bad,FAR
+Hang or unhang object,74,0.324
+Do any two tasks consecutively.,40,0.3
+"Do any task, and then reset the scene.",27,0.296
+"Fold, spread out, or clump object",65,0.292
+Do any three tasks consecutively.,33,0.273
+Move object to a new position and orientation,261,0.272
+Open or close hinged object,69,0.261
+Use cloth to clean something,33,0.242
+Move lid on or off of container,76,0.197
+Press button,42,0.19
+Move object into or out of container,267,0.176
+Open or close slidable objects,42,0.167

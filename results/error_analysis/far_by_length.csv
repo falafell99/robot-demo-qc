@@ -1,0 +1,6 @@
+length_quintile,n_bad,FAR
+Q1 shortest,301,0.017
+Q2,307,0.173
+Q3,292,0.325
+Q4,301,0.385
+Q5 longest,299,0.391

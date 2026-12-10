@@ -1,0 +1,21 @@
+uuid,set,task_short,category,note
+AUTOLab+cf2a60c6+2023-11-20-11h-03m-04s,false_accept,pack towel in container,A_wrong_end_state,towel ends on the table beside the container; motion looks like a normal pick-place
+IPRL+89b42cd2+2023-11-27-17h-01m-28s,false_accept,hang towel,D_occluded_or_out_of_view,towel lifted then outcome hidden by arm / out of frame in ext1 view
+AUTOLab+84bd5053+2023-10-13-21h-06m-01s,false_accept,move object (cup from shelf),C_subtle_not_visible,cup relocated; why it failed is not visible at 4 frames
+AUTOLab+cf2a60c6+2023-12-17-17h-38m-18s,false_accept,do any task then reset,E_ambiguous_task_spec,open-ended task; item moved out of basket; failure criterion unknowable from instruction
+RAIL+d027f2ae+2023-06-22-14h-52m-38s,false_accept,move block,D_occluded_or_out_of_view,last frame filled by the gripper; end state hidden
+REAL+4f8ca688+2023-07-15-11h-50m-52s,false_accept,hang shirt on chair,C_subtle_not_visible,shirt ends on chair; failure (placement quality?) not visible
+AUTOLab+5d05c5aa+2023-11-17-20h-55m-55s,false_accept,bag in/out,B_side_effect_drop_or_knock,objects scattered; cup ends on table away from the rest
+AUTOLab+5d05c5aa+2023-11-12-21h-40m-37s,false_accept,clean up the table,B_side_effect_drop_or_knock,ball rolls off plate area; task only partly done
+REAL+4f8ca688+2023-06-08-12h-15m-55s,false_accept,pour granular,C_subtle_not_visible,pour happens; spill / amount not visible at this resolution
+RAIL+d027f2ae+2023-10-04-10h-12m-15s,false_accept,move bowl,C_subtle_not_visible,bowl moved and placed; failure reason not visible
+AUTOLab+cf2a60c6+2023-11-27-09h-21m-03s,false_accept,wrap pen in towel and stuff in container,A_wrong_end_state,towel left on table and pen not wrapped; second step never done
+TRI+938130c4+2023-08-21-14h-18m-10s,false_accept,lid on/off,D_occluded_or_out_of_view,arm covers the container in the last frame
+AUTOLab+t3d58310+2023-09-02-13h-24m-17s,false_accept,move rope into hinge,C_subtle_not_visible,small object; outcome not readable
+REAL+de601749+2023-06-11-16h-14m-34s,false_accept,lid on/off,A_wrong_end_state,glass lid state unclear at end; pot lid not clearly placed
+REAL+4f8ca688+2023-08-31-14h-10m-03s,false_accept,open/close hinged (cabinet),D_occluded_or_out_of_view,arm inside cabinet; door state hidden
+ILIAD+j807b3f8+2023-06-15-13h-45m-59s,false_accept,open/close toaster door,C_subtle_not_visible,small door state change; hard to see at 400 px
+WEIRD+9338a0f6+2023-12-04-20h-55m-23s,false_reject,move object into container,F_label_noise_suspected,robot barely moves in all 4 frames but episode is marked success
+IPRL+89b42cd2+2023-11-24-19h-46m-06s,false_reject,open microwave,G_atypical_but_valid_motion,door opened successfully; contact-rich motion looks unusual to the classifier
+WEIRD+e604eeed+2023-11-28-19h-51m-17s,false_reject,press button,G_atypical_but_valid_motion,tiny motion; a short successful press looks like an abort
+AUTOLab+0d4edc83+2023-12-02-13h-57m-38s,false_reject,lid off,G_atypical_but_valid_motion,lid lifted and placed; valid success with hesitant motion
